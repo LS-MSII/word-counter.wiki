@@ -16,6 +16,8 @@ Word Counter should be able to count the total words of the sample text.
 
 Total words: 31
 
+Git branch/tag: `total`
+
 # Task 3
 
 Word Counter should be able to count the words filtered from the text.
@@ -26,3 +28,5 @@ The filters will be (in brackets the solution):
 * Words with more than two characters (19)
 * Keywords (7)
   * cool, text, make, a, huh.
+
+Git branch/tag: `filters`
