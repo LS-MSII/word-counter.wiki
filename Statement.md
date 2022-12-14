@@ -22,7 +22,7 @@ Word Counter should be able to count the words filtered from the text.
 
 The filters will be (in brackets the solution):
 
-    Words that start with a vowel (5)
-    Words with more than two characters (18)
-    Keywords (6)
-        cool, text, make, a, huh.
+* Words that start with a vowel (6)
+* Words with more than two characters (19)
+* Keywords (7)
+  * cool, text, make, a, huh.
