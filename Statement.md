@@ -1,9 +1,6 @@
-
-# Home
-
 This exercise is divided into multiple **tasks** and will be developed incrementally. The aim is to **count words** given some **filters**. These filters can be simple filters or compound filters. Each task increases the difficulty and complexity of the exercise.
 
-## Task 1
+# Task 1
 
 You must design a program that allows you to apply word filters to a text, the operation must be similar to that of the program that you will find in the following link: [Word Counter](https://wordcounter.net/). Remember that you must apply the concepts of (Efficient) Object Oriented Design. The result of calling the functionalities requested for each task must be printed on the screen. Apply for each task, at least, all the concepts learned up to that session.
 
@@ -13,8 +10,19 @@ Example text:
 
 The program must not wait for any input from the user and must display the results on the screen.
 
-## Task 2
+# Task 2
 
 Word Counter should be able to count the total words of the sample text.
 
 Total words: 31
+
+# Task 3
+
+Word Counter should be able to count the words filtered from the text.
+
+The filters will be (in brackets the solution):
+
+    Words that start with a vowel (5)
+    Words with more than two characters (18)
+    Keywords (6)
+        cool, text, make, a, huh.
