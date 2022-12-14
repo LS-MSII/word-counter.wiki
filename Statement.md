@@ -9,7 +9,7 @@ You must design a program that allows you to apply word filters to a text, the o
 
 Example text:
 
-> This is a cool text that serves as a test game for the word counting kata. Don't make me a hustler or hyper-architect design. I see you, huh.
+> This is a cool text that serves as a test game for the word counting kata. Don't make me a hyper-architect's design. I see you, huh.
 
 The program must not wait for any input from the user and must display the results on the screen.
 
