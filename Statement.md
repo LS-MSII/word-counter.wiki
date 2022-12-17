@@ -4,9 +4,9 @@ This exercise is divided into multiple **tasks** and will be developed increment
 
 You must design a program that allows you to apply word filters to a text, the operation must be similar to that of the program that you will find in the following link: [Word Counter](https://wordcounter.net/). Remember that you must apply the concepts of (Efficient) Object Oriented Design. The result of calling the functionalities requested for each task must be printed on the screen. Apply for each task, at least, all the concepts learned up to that session.
 
-Example text:
+Text:
 
-> This is a cool text that serves as a test game for the word counting kata. Don't make me a hyper-architect's design. I see you, huh.
+> This is a cool text that serves as a test game for the word counter example. Don't make me a hyper-architect's design. I see you, arr!
 
 The program must not wait for any input from the user and must display the results on the screen.
 
