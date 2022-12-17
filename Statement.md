@@ -46,5 +46,5 @@ Git branch/tag: `compound-filters`
 
 Word Counter should be able to count the words filtered from the text.
 
-* (fdsl1) Only keywords that do not start with a vowel.
-* (fdsl2) Words that do not start with a vowel or that do start with a vowel but have more than two characters.
+* (fdsl1) Only keywords that do not start with a vowel (3).
+* (fdsl2) Words that do not start with a vowel or that do start with a vowel but have more than two characters (8).
