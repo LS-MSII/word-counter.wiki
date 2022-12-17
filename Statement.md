@@ -41,3 +41,10 @@ Word Counter should be able to count the words filtered from the text.
   * Keywords: cool, text, make, a, huh.
 
 Git branch/tag: `compound-filters`
+
+# Task 5
+
+Word Counter should be able to count the words filtered from the text.
+
+* (fdsl1) Only keywords that do not start with a vowel.
+* (fdsl2) Words that do not start with a vowel or that do start with a vowel but have more than two characters.
