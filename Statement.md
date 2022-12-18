@@ -24,10 +24,10 @@ Word Counter should be able to count the words filtered from the text.
 
 The filters will be (in brackets the solution):
 
-* Words that start with a vowel (6)
+* Words that start with a vowel (8)
 * Words with more than two characters (19)
 * Keywords (7)
-  * cool, text, make, a, huh.
+  * cool, text, make, a, arr.
 
 Git branch/tag: `filters`
 
@@ -38,7 +38,7 @@ Word Counter should be able to count the words filtered from the text.
 * (fc1) Count only the words that begin with a vowel and have more than 2 characters (1).
 * (fc2) Count only keywords that start with a vowel (1).
 * (fc3) Count only keywords that start with a vowel and have more than two characters (0).
-  * Keywords: cool, text, make, a, huh.
+  * Keywords: cool, text, make, a, arr.
 
 Git branch/tag: `compound-filters`
 
