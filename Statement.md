@@ -14,7 +14,7 @@ The program must not wait for any input from the user and must display the resul
 
 Word Counter should be able to count the words filtered from the text.
 
-Total words: 31
+Total words: 26
 
 Git branch/tag: `total`
 
