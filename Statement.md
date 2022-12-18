@@ -2,7 +2,7 @@ This exercise is divided into multiple **tasks** and will be developed increment
 
 # Task 1
 
-You must design a program that allows you to apply word filters to a text, the operation must be similar to that of the program that you will find in the following link: [Word Counter](https://wordcounter.net/). Remember that you must apply the concepts of (Efficient) Object Oriented Design. The result of calling the functionalities requested for each task must be printed on the screen. Apply for each task, at least, all the concepts learned up to that session.
+You must design a program that allows you to apply word filters to a text, the operation must be similar to that of the program that you will find in the following link: [Word Counter](https://wordcounter.net/). Remember that you must apply the concepts of Clean Object Oriented Design.
 
 Text:
 
